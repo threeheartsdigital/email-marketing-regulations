@@ -1,5 +1,5 @@
 # Japan
-Japan regulates advertising email under the Act on Specified Commercial Transactions (ASCT) and the Act on the Regulation of Transmission of Specified Electronic Mail (Anti-Spam Act). The Act on the Protection of Personal Information (APPI) also covers subscriber data. Amendments promulgated on 17 July 2026 introduce financial sanctions for certain breaches. Most provisions will take effect on a date set by Cabinet Order within two years of promulgation.
+Japan regulates advertising email under the Act on Specified Commercial Transactions (ASCT) and the Act on the Regulation of Transmission of Specified Electronic Mail (Anti-Spam Act). The Act on the Protection of Personal Information (APPI) also covers subscriber data. Amendments promulgated on 17 July 2026 introduce financial sanctions for certain breaches. The Personal Information Protection Commission's timetable provides for full implementation by July 2028. A Cabinet Order will set the main commencement date.
 
 ## Content required
 Advertising emails must identify the sender or organisation responsible for sending them. They must state that the recipient can opt out and provide the email address or URL used to do so, as well as the sender's address and contact details for enquiries or complaints. Official guidance allows some of this information to appear on a directly accessible linked page. Sender information must not be falsified.
@@ -21,3 +21,4 @@ Under Article 34 of the Anti-Spam Act, falsifying sender information or breachin
 - [Electronic Marketing: Japan](https://www.dlapiperdataprotection.com/index.html?t=electronic-marketing&c=JP)
 - [Consumer Affairs Agency – mail-order advertising](https://www.no-trouble.caa.go.jp/what/mailorder/)
 - [Personal Information Protection Commission – 2026 amendments](https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/)
+- [Personal Information Protection Commission – commencement timetable (Japanese)](https://www.ppc.go.jp/news/press/2026/260717/)

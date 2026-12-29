@@ -14,8 +14,11 @@ For an ordinary breach, the Communications Authority may issue an enforcement no
 
 Under the PDPO, using personal data in direct marketing without the required consent carries a fine of up to 500,000 HKD and 3 years' imprisonment, rising to 1 million HKD and 5 years where data is provided to others for gain.
 
+On 21 December 2026, the government presented proposals to introduce administrative fines and increase criminal penalties under the PDPO. The figures above reflect the existing rules.
+
 ## Additional reading
 - [The Unsolicited Electronic Messages Ordinance (UEMO)](https://www.gov.hk/en/residents/communication/infosec/guidelines/antispam.htm)
 - [OFCA: frequently asked questions on the UEMO](https://www.ofca.gov.hk/en/consumer_focus/guide/others/uemo/faq_uemo/general_information_uemo/index.html)
 - [OFCA – required sender information](https://www.ofca.gov.hk/en/consumer_focus/guide/others/uemo/contravention/index.html)
 - [Privacy Commissioner – direct marketing guidance](https://www.pcpd.org.hk/english/publications/files/GN_DM_e.pdf)
+- [Government briefing on proposed PDPO amendments (Chinese)](https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm)

@@ -15,7 +15,7 @@ The TDRA policy's two-year record-retention provision is directed at licensed pr
 Separate telemarketing rules (Cabinet Decisions 56 and 57 of 2024, which replaced the 2023 rules and extended them to social media messaging) require licences, restrict calling hours and impose a Do Not Call Registry – these target calls and messaging rather than email, but enforcement under them is active.
 
 ## Penalties
-Licensed telecoms providers can face fines of up to 10 million AED per violation of the telecoms framework. Other senders should check the consumer, privacy, sector and free-zone penalties that apply to them.
+Licensed telecoms providers can face fines of up to 10 million AED per violation of the telecoms framework. Article 26 of the federal PDPL leaves the list of violations and administrative penalties to Cabinet decisions. The telecoms ceiling applies to licensees, so check the rules specific to your business and any applicable free zone before quoting a fine.
 
 ## Additional reading
 - [TDRA: Unsolicited Electronic Communications Regulatory Policy](https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/cellular-phone-spam-regulatory-policy-English.ashx)

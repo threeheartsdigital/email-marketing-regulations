@@ -12,9 +12,9 @@ Obtain explicit written consent in advance unless an exception applies. You may 
 There is a narrow existing-customer exception: you may email someone whose details you obtained during a purchase (or purchase negotiations) only if you told them at the time that their details would be used for advertising, gave them a simple, free chance to refuse and they didn't object. Your advert must relate to a similar type of product or service.
 
 ## Penalties
-A court may award up to 1,000 ILS for each advertising message knowingly sent in breach of section 30A, without requiring proof of loss. Criminal penalties can also apply.
+A court may award up to 1,000 ILS for each advertising message knowingly sent in breach of section 30A, without requiring proof of loss. Sending adverts in breach of section 30A(b) or (c) can also attract a criminal fine of up to 226,000 ILS under section 61(a)(4) of the Penal Law.
 
-The Privacy Protection Authority can separately impose administrative fines for breaches of the Privacy Protection Law.
+The Privacy Protection Authority can impose separate administrative fines for privacy breaches. An organisation can apply for a reduction if the fine exceeds 5% of its turnover. The reduction depends on evidence of turnover and is subject to statutory minimum amounts.
 
 ## Additional reading
 - [FAQ on Spam email from the Ministry of Communications](https://www.gov.il/en/pages/17052018_7)
@@ -22,3 +22,5 @@ The Privacy Protection Authority can separately impose administrative fines for 
 - [Communications Law amendment introducing section 30A](https://fs.knesset.gov.il/17/law/17_lsr_299991.pdf)
 - [Privacy Protection Authority – enforcement](https://www.gov.il/he/pages/enforcement-0)
 - [Privacy Protection Authority – Amendment 13 FAQ](https://www.gov.il/he/pages/tikun13_qa?chapterIndex=6)
+- [Penal Law, section 61 (Hebrew)](https://www.btl.gov.il/Laws1/00_0080_000000.pdf#page=20)
+- [Privacy Protection Law, Fifth Schedule, paragraph 7 (Hebrew)](https://fs.knesset.gov.il/25/law/25_ls_bk_4704176.pdf#page=75)
