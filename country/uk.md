@@ -4,24 +4,28 @@ Email marketing in the UK is governed by the UK GDPR (the UK's post-Brexit imple
 All three were significantly amended by the Data (Use and Access) Act 2025 (DUAA), which received Royal Assent on 19 June 2025. Its key changes for email marketers took effect on 5 February 2026: PECR fines were raised from 500,000 GBP to UK GDPR levels, and a new soft opt-in for charities was introduced.
 
 ## Content required
-You must not disguise or conceal your identity, and every email must include a valid contact address the recipient can use to opt out. (Companies must separately include a geographic address in commercial emails under the E-Commerce Regulations 2002.) If you are sending a promotion, the E-Commerce Regulations also require you to make it clear that it is a promotion and what the conditions attached are.
+Identify the sender and include a valid address for opt-outs. Make promotions and their conditions clear. The E-Commerce Regulations 2002 require covered providers to make their geographical address readily accessible. Companies also have separate disclosure duties for business letters.
 
 ## Consent
-In short, you must not send electronic mail marketing to individuals, unless
-- they have specifically consented to receive email from you, or
-- they are an existing customer who bought (or negotiated to buy) a similar product or service from you in the past, and you gave them a simple way to opt out both when you first collected their details and in every message you have sent. This is called 'soft opt-in'.
+Under PECR, you generally need consent to send unsolicited marketing emails to individual subscribers, including sole traders. There are two soft opt-ins, one for sales and one for charities.
 
 There is no fixed statutory window for processing an unsubscribe – the ICO's guidance says you must act promptly and stop sending marketing once someone opts out.
 
 ## Notable exceptions or requirements
-The commercial soft opt-in rule means you may be able to email your own customers, but it does not apply to prospective customers or new contacts (e.g. from bought-in lists).
+The commercial soft opt-in can apply if you collected the address directly during a sale or genuine negotiations for a sale. A request for a quote can qualify even if the person never buys. You can only promote your own similar products or services. Offer a simple opt-out when you collect the address and in every email. Bought-in lists don't qualify.
 
-Since 5 February 2026, charities benefit from their own soft opt-in: they may email supporters without prior consent where the sole purpose is furthering the charity's charitable purposes, the contact details were collected when the recipient expressed interest in or offered support for those purposes, and an opt-out was offered at collection and in every message.
+Charities can use the charitable purposes soft opt-in only for contact details they collected **on or after 5 February 2026** when someone expressed interest in or offered support for their charitable purposes. The email must solely further those purposes. Offer an opt-out at collection and in every message. A donation made in 2025 alone doesn't qualify.
+
+Corporate subscribers, such as limited companies and limited liability partnerships, can generally receive unsolicited marketing emails without prior consent under PECR. The sender identification and opt-out rules still apply. If you use a named employee's personal data, you also need to comply with the UK GDPR and respect their right to object.
 
 ## Penalties
-The maximum fine under both the UK GDPR and PECR is up to 17.5 million GBP, or 4% annual global turnover – whichever is higher. (PECR fines were previously capped at 500,000 GBP; the higher maximum applies to conduct after 5 February 2026.)
+For breaches of PECR's email marketing rules, the maximum fine is 17.5 million GBP or, for an undertaking, 4% of the previous year's worldwide turnover if higher. This matches the higher UK GDPR maximum.
 
 ## Additional reading
 - [ICO: UK GDPR guidance and resources](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/)
 - [ICO: Direct marketing using electronic mail](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/)
-- [ICO: The Data (Use and Access) Act 2025 – changes to PECR](https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-duaa-summary-of-the-changes/privacy-and-electronic-communications/)
+- [PECR, regulation 22 – marketing by electronic mail](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22)
+- [ICO – business marketing](https://ico.org.uk/for-organisations/advice-for-small-organisations/direct-marketing-and-data-protection/marketing-and-data-protection-in-detail/)
+- [E-Commerce Regulations 2002, regulation 6](https://www.legislation.gov.uk/uksi/2002/2013/regulation/6)
+- [Company disclosures, regulation 25](https://www.legislation.gov.uk/uksi/2015/17/regulation/25/made)
+- [Data (Use and Access) Act 2025](https://www.legislation.gov.uk/ukpga/2025/18)

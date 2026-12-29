@@ -1,31 +1,34 @@
 # Germany
-Germany has some of the strictest email marketing laws in the world. The German regulations are defined by the Act Against Unfair Competition (UWG, Section 7 of which governs unsolicited commercial email), the GDPR together with the Federal Data Protection Act (BDSG), and the German Digital Services Act (Digitale-Dienste-Gesetz, or DDG). The DDG replaced the Telemedia Act (TMG) in May 2024 – the legal notice requirements previously in Section 5 TMG now sit in Section 5 DDG.
+Section 7 of Germany's Act Against Unfair Competition (UWG) governs unsolicited marketing email. The GDPR and Federal Data Protection Act (BDSG) govern the handling of personal data. The German Digital Services Act (DDG) covers provider disclosures and identification of commercial email.
 
 ## Content required
-Marketing emails must include contact information and clear identification of the sender in the form of a legal notice. This legal notice can be linked to but must contain the following information:
+Make the commercial nature of your email and the sender's identity clear. Include a valid address for opt-outs. A direct link to your legal notice is a practical way to make provider details accessible. Under section 5 DDG, the details include the following where applicable.
 - The name of the sender and, if applicable, company name
-- The authorised representatives for legal entities
+- The legal form and authorised representatives of a legal entity
 - The postal address of the sender (a P.O. box is not sufficient)
 - Details enabling rapid electronic contact, including the sender's email address (a contact form can suffice in place of a phone number)
 - Any applicable commercial, cooperative, association, or partnership register numbers
 - If available, the sender's VAT identification number or business identification number
 
-All of this information must be easy to recognise, directly accessible (linked directly from the email), and permanently available to your recipients. The commercial nature of the message and its sender must not be concealed – there is no legal list of banned subject line words, despite what some deliverability guides suggest.
+Keep these details easy to find, directly accessible and permanently available.
 
 ## Consent
-Both the GDPR and the Act Against Unfair Competition require that you have the consent of your recipient before sending them marketing emails, unless they are your existing customer (the soft opt-in under Section 7(3) UWG, which requires the address to have been obtained in connection with a sale, covers your own similar products or services only, and needs an opt-out offered at collection and in every message).
+Under section 7 UWG, get prior express consent unless you obtained the address during a sale, promote your own similar goods or services and the customer hasn't objected. To use this exception, explain at collection and in every message that customers can object without paying more than basic transmission costs.
 
-Consent should be collected through a double opt-in registration as you must store records of consent.
+Keep evidence of consent. A double opt-in can help demonstrate that the person who controls the address confirmed the subscription.
 
-In November 2025, the European Court of Justice confirmed that the soft opt-in can also apply where the email address was obtained when signing up for a free account, provided the free account primarily serves as a step towards the provider's paid services.
+In November 2025 the Court of Justice of the EU considered a free account that included limited access to articles and a related newsletter alongside a paid subscription. In those circumstances the court accepted that the publisher had obtained the address in the context of a sale. A free sign-up alone doesn't establish this. Assess any other use of personal data separately under the GDPR.
 
 ## Notable exceptions or requirements
-As Germany follows GDPR, some organisations (public authorities, or those doing large-scale monitoring or large-scale processing of sensitive data) must appoint a data protection officer. The BDSG goes further: appointment is generally required once at least 20 people are continuously engaged in automated processing of personal data, or where data is processed commercially for transfer or for market or opinion research.
+Under section 38 BDSG, a data protection officer is generally required once at least 20 people regularly carry out automated processing of personal data. Other triggers can apply regardless of staff numbers, including processing that requires a data protection impact assessment.
 
 ## Penalties
-The maximum fine available under the GDPR is up to 20 million EUR, or 4% annual global turnover – whichever is higher. Under the DDG, concealing the commercial nature or sender of a commercial email can be fined up to 300,000 EUR, and a missing or incomplete legal notice up to 50,000 EUR. Breaches of the UWG's spam rules are typically enforced through cease-and-desist injunctions and damages.
+For serious GDPR breaches, fines can reach 20 million EUR or, for an undertaking, 4% of the previous year's worldwide turnover if higher. Under the DDG, intentionally concealing the sender or commercial nature of an email can attract up to 300,000 EUR and missing mandatory provider details up to 50,000 EUR. Breaches of the UWG's spam rules are typically enforced through injunctions and damages.
 
 ## Additional reading
 - [Federal Data Protection Act, Section 38](https://www.gesetze-im-internet.de/englisch_bdsg/englisch_bdsg.html#p0315)
 - [Digitale-Dienste-Gesetz, Section 5 (German)](https://www.gesetze-im-internet.de/ddg/__5.html)
 - [DLA Piper: Electronic marketing in Germany](https://www.dlapiperdataprotection.com/index.html?t=electronic-marketing&c=DE)
+- [Act Against Unfair Competition, section 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html)
+- [Court of Justice of the EU – Inteligo Media](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62023CJ0654)
+- [DDG, section 33](https://www.gesetze-im-internet.de/ddg/__33.html)
