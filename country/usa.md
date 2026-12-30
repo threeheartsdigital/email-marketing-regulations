@@ -25,5 +25,5 @@ As of December 2026, the Federal Trade Commission (FTC) lists a maximum civil pe
 - [FTC.gov: CAN-SPAM Act: A Compliance Guide for Business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)
 - [CAN-SPAM requirements, 15 USC § 7704](https://uscode.house.gov/us/usc/119-120/t15/s7704/)
 - [Indiana Attorney General – consumer data rights](https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf)
-- [Kentucky Consumer Data Protection Act](https://www.ag.ky.gov/about/Office-Divisions/ODP/Pages/default.aspx)
+- [Kentucky Consumer Data Protection Act](https://apps.legislature.ky.gov/record/24rs/hb15.html)
 - [Rhode Island Data Transparency and Privacy Protection Act](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/6-48.1-1.htm)

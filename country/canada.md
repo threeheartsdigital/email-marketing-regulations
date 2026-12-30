@@ -55,5 +55,5 @@ CASL's private right of action was suspended before its intended start date of 1
 
 - [Frequently Asked Questions about Canada's Anti-Spam Legislation](https://crtc.gc.ca/eng/com500/faq500.htm)
 - [Government of Canada: Canada's Anti-Spam Legislation](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en)
-- [CASL, sections 10–11, 20 and 31–33](https://laws-lois.justice.gc.ca/pdf/E-1.6.pdf)
+- [CASL, sections 10–11, 20 and 31–33](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/FullText.html)
 - [Government of Canada – getting consent to send email](https://www.ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email)

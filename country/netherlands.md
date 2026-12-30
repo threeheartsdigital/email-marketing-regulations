@@ -25,7 +25,7 @@ Under article 15.4(2), the ACM can fine a business up to 900,000 EUR or 1% of it
 ## Additional reading
 
 - [ACM – preventing spam in advertising (Dutch)](https://www.acm.nl/nl/verkoop-aan-consumenten/reclame-en-verleiden/spam-voorkomen-uw-reclame)
-- [Telecommunications Act, article 11.7 (Dutch)](https://wetten.overheid.nl/BWBR0009950/#Hoofdstuk11_Artikel11.7)
-- [Telecommunications Act, article 15.4 (Dutch)](https://wetten.overheid.nl/BWBR0009950/#Hoofdstuk15_Artikel15.4)
+- [Telecommunications Act, article 11.7 (Dutch)](https://wetten.overheid.nl/BWBR0009950/#Hoofdstuk11_Paragraaf11.1_Artikel11.7)
+- [Telecommunications Act, article 15.4 (Dutch)](https://wetten.overheid.nl/BWBR0009950/#Hoofdstuk15_Paragraaf15.2_Artikel15.4)
 - [Dutch Advertising Code – Email Code, article 7 (Dutch)](https://www.reclamecode.nl/nederlandse-reclame-code/bijzondere-reclamecodes/)
 - [Dutch government – advertising rules and fines](https://business.gov.nl/regulations/advertising/)
