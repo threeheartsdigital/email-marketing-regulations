@@ -1,6 +1,6 @@
 # Email marketing regulations around the world (2027)
 
-_Last reviewed on 29 December 2026._
+_Last reviewed on 31 December 2026._
 
 Where you send a campaign and where your subscribers read it can both affect which laws apply. Start with the countries involved, then check each guide for the rules on consent, email content and unsubscribing.
 

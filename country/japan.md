@@ -12,7 +12,7 @@ Identify the sender and give their address and contact details for enquiries or 
 
 Obtain prior consent unless an exception applies under each law that covers your message. An ongoing business relationship may qualify under the Anti-Spam Act. A past purchase alone doesn't establish permission to send advertising under both Acts.
 
-For mail-order advertising covered by the ASCT, keep proof of consent or the recipient's request for three years after the last advertising email. Under the Anti-Spam Act, keep consent records while sending continues and for at least one month after the last message. An order under article 7 can require you to keep records for a year after the last affected email.
+For mail-order advertising covered by the ASCT, keep proof of consent or the recipient's request for three years after the last advertising email. Under the Anti-Spam Act, keep consent records while sending continues and for at least one month after the last message. If you receive an order under article 7, you may need to keep records for a year after the last affected email.
 
 ## Notable exceptions or requirements
 
@@ -26,7 +26,7 @@ Under the ASCT, breaching the email consent, opt-out or record-keeping rules can
 
 ## Additional reading
 
-- [Consumer Affairs Agency: guidance on advertising email under the ASCT](https://www.caa.go.jp/policies/policy/consumer_transaction/specifed_email/pdf/specifed_email_180709_0001.pdf)
+- [Consumer Affairs Agency: guidance on advertising email under the ASCT](https://www.caa.go.jp/policies/policy/consumer_transaction/specifed_email/pdf/specifed_email_180709_0001.pdf) (see page 6 for penalties)
 - [Overview of Japanese anti-spam law (DEKYO)](https://www.dekyo.or.jp/soudan/contents/antispam/data/en/EN_Overview_of_Japanese_Anti-Spam_Law.pdf)
 - [Consumer Affairs Agency – mail-order advertising](https://www.no-trouble.caa.go.jp/what/mailorder/)
 - [ASCT, articles 12-3, 72 and 74 (Japanese)](https://laws.e-gov.go.jp/law/351AC0000000057)
