@@ -21,7 +21,7 @@ Under section 7 UWG, get prior express consent unless you obtained the address d
 
 Keep evidence of consent. A double opt-in can help demonstrate that the person who controls the address confirmed the subscription.
 
-In November 2025, the Court of Justice of the EU considered a free account that included limited access to articles and a related newsletter alongside a paid subscription. In those circumstances the court accepted that the publisher had obtained the address in the context of a sale. A free sign-up alone doesn't establish this. Assess any other use of personal data separately under the GDPR.
+In November 2025, the Court of Justice of the EU considered a free account that included limited access to articles and a related newsletter alongside a paid subscription. In those circumstances the court accepted that the publisher had obtained the address in the context of a sale. A free sign-up alone doesn't establish this. If the EU soft opt-in conditions are met, you don't need a separate legal basis under article 6(1) of the GDPR to use the address to send those emails. Assess any other use of personal data separately under the GDPR.
 
 ## Notable exceptions or requirements
 

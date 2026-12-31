@@ -10,6 +10,8 @@ Identify who authorised the message and give accurate contact details. Keep thos
 
 Commercial electronic messages covered by the Act can only be sent if the account holder (for example, the person who owns the email) has given permission. Permission can be given directly or, in limited circumstances, through inferred consent.
 
+Don't email someone to ask for permission to send marketing. ACMA treats the request itself as marketing.
+
 - **Express consent** means the recipient actively agreed to receive marketing, for example by signing up to your mailing list.
 - **Inferred consent** can arise from someone's conduct or an existing relationship. Your offer must be relevant to that relationship.
 

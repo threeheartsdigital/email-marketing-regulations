@@ -21,11 +21,14 @@ Recipients can object without giving a reason or paying a fee. Acknowledge the r
 
 ## Penalties
 
-Infringements of the Code of Economic Law carry criminal fines, decided on a case-by-case basis.
+For breaches of article XII.13, criminal fines range from 260 to 250,000 EUR including surcharges, rising to 500,000 EUR for breaches in bad faith. In either case, the maximum is 6% of total annual turnover if higher.
+
 For serious GDPR breaches, fines can reach 20 million EUR or, for an undertaking, 4% of the previous year's worldwide turnover if higher.
 
 ## Additional reading
 
+- [Code of Economic Law, articles XV.70, XV.120 and XV.121 (French)](https://www.ejustice.just.fgov.be/eli/loi/2013/02/28/2013A11134/justel)
+- [FPS Economy – level 3 and 4 fines including surcharges (Dutch)](https://economie.fgov.be/sites/default/files/Files/Entreprises/Contractuele-bedingen-overeenkomsten-huishoudhulp-van-dienstenchequeondernemingen.pdf#page=7)
 - [GDPR official legal text on EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [Royal Decree of 4 April 2003](https://www.ejustice.just.fgov.be/cgi/article_body.pl?language=fr&caller=summary&pub_date=03-05-28&numac=2003011238)
 - [FPS Economy – spam](https://economie.fgov.be/fr/themes/line/commerce-electronique/spam)

@@ -8,7 +8,7 @@ Under section 69 of POPIA, every marketing email must identify the sender or the
 
 ## Consent
 
-You generally need prior consent to send marketing emails.
+You generally need prior written consent to send marketing emails. You can use Form 4, a substantially similar form or another free, reasonably accessible method such as email. Failing to opt out doesn't count as consent.
 
 You may email existing customers without fresh consent if you collected their details during a sale, you are marketing your own similar products or services and they haven't objected. Give them a free, easy way to opt out both when you collect their details and in every message.
 
@@ -28,5 +28,7 @@ CPA penalties can reach 1 million ZAR or 10% of annual turnover, whichever is hi
 
 - [Information Regulator: Guidance Notes](https://inforegulator.org.za/guidance-notes/)
 - [POPIA, section 69](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf#page=39)
+- [Information Regulator – amended regulation 6 on consent](https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf#page=7)
+- [POPIA, section 109 – administrative fines](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf#page=52)
 - [National Consumer Commission – registration and monthly checks](https://thencc.org.za/ncc-extends-closing-date-for-direct-marketer-registration/)
 - [Information Regulator – FT Rams Consulting](https://inforegulator.org.za/wp-content/uploads/2025/11/MEDIA-STATEMENT_INFORMATION-REGULATORS-LATEST-UPDATE-Journalist-ver.pdf#page=5)

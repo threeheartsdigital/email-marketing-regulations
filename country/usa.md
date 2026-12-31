@@ -20,10 +20,15 @@ State privacy laws can impose additional duties when you collect and use subscri
 
 As of December 2026, the Federal Trade Commission (FTC) lists a maximum civil penalty of 53,088 USD for each email that violates CAN-SPAM. Other federal regulators, state attorneys general and internet access providers can also take action in certain circumstances. Individual recipients have no private right of action under CAN-SPAM.
 
+Recipients may be able to sue under state law. For example, Washington's Commercial Electronic Mail Act covers false or misleading subject lines where the sender knew of the problem or that knowledge can fairly be inferred from objective circumstances. For cases filed on or after 11 June 2026, recipients can claim 100 USD per email that breaches the Act or actual damages, whichever is higher.
+
 ## Additional reading
 
 - [FTC.gov: CAN-SPAM Act: A Compliance Guide for Business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business)
 - [CAN-SPAM requirements, 15 USC § 7704](https://uscode.house.gov/us/usc/119-120/t15/s7704/)
+- [CAN-SPAM and state laws, 15 USC § 7707](https://uscode.house.gov/us/usc/119-120/t15/s7707/)
+- [Washington – commercial email rules and damages, RCW 19.190](https://apps.leg.wa.gov/Rcw/default.aspx?cite=19.190&full=true)
+- [Washington – Commercial Electronic Mail Act amendments, HB 2274](https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/2274-S.SL.htm)
 - [Indiana Attorney General – consumer data rights](https://www.in.gov/attorneygeneral/resources/bills-rights/Bill%20of%20Rights%20-%20Consumer%20Data%20v2026.pdf)
 - [Kentucky Consumer Data Protection Act](https://apps.legislature.ky.gov/record/24rs/hb15.html)
 - [Rhode Island Data Transparency and Privacy Protection Act](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/6-48.1-1.htm)

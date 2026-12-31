@@ -20,10 +20,13 @@ Opening an online shopping account alone doesn't make someone a customer. The CN
 
 ## Penalties
 
-For consumer protection breaches of article L34-5, administrative fines can reach 75,000 EUR for an individual or 375,000 EUR for a legal person. A Constitutional Council ruling limits overlapping proceedings for the same facts. The affected enforcement provisions are due to be repealed on 31 October 2027. Check for replacement legislation before relying on these figures.
+For consumer protection breaches of article L34-5, administrative fines can reach 75,000 EUR for an individual or 375,000 EUR for a legal person. The CNIL can impose higher fines for breaches of the same article. In 2024, it fined Orange 50 million EUR for displaying adverts among emails without consent and continuing to read cookies after users withdrew consent.
+
+A Constitutional Council ruling limits overlapping proceedings for the same facts. The affected enforcement provisions are due to be repealed on 31 October 2027. Check for replacement legislation before relying on these figures.
 
 ## Additional reading
 
 - [CNIL – rules for electronic communications (French)](https://www.cnil.fr/fr/communication-electronique-quelles-regles)
 - [Postal and Electronic Communications Code, article L34-5 (French)](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000051750918)
 - [Constitutional Council decision of 25 June 2026 (French)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054311753)
+- [Conseil d'État – CNIL's fine against Orange (French)](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-16/501268)
