@@ -1,22 +1,28 @@
 # Iceland
-Iceland is part of the EEA rather than the EU, and applies the GDPR through its Data Protection Act No. 90/2018. Email marketing itself is governed by Article 94 of the Electronic Communications Act No. 70/2022, which requires prior opt-in consent for direct marketing by email. The Electronic Communications Office (Fjarskiptastofa) enforces the marketing rules, while the Data Protection Authority (Persónuvernd) oversees data protection.
+
+Article 94 of Iceland's Electronic Communications Act 70/2022 covers direct marketing by email. Fjarskiptastofa enforces these rules. Iceland applies the GDPR as a member of the European Economic Area, and its Data Protection Authority (Persónuvernd) oversees data protection.
 
 ## Content required
+
 Every marketing email must clearly identify the sender, including the sender's name and mailing address.
 
 ## Consent
-You can only send marketing emails to those who have provided prior, informed consent to receive marketing emails from you.
 
-This can be either by having a double opt-in or by checking an explicit checkbox while subscribing with your privacy policy link mentioned there.
+Get prior informed consent unless one of the following exceptions applies.
 
 ## Notable exceptions or requirements
-There is a soft opt-in for existing customers: you may market your own products or services to them, provided a free opt-out was offered at sign-up and is included in every message. General corporate email addresses (such as info@) may be used for B2B marketing.
 
-As Iceland applies GDPR through the EEA, some organisations (public authorities, or those doing large-scale monitoring or large-scale processing of sensitive data) must appoint a data protection officer.
+You can promote your own goods or services to existing customers who haven't objected if you offered a free opt-out when they registered and in every message. Article 94 also permits marketing to general addresses of companies and institutions, such as `info@example.com`. This exception doesn't cover a named employee's address.
 
 ## Penalties
-For breaches of the email marketing rules, Fjarskiptastofa can impose administrative fines of up to 4% of a company's total turnover for the preceding financial year (10,000 to 10 million ISK for individuals). Under the Data Protection Act, fines range from 100,000 ISK up to 2.4 billion ISK or 4% of annual global turnover for serious violations.
+
+For breaches of article 94, article 102 directs Fjarskiptastofa to the enforcement powers in the Marketing Act 44/2026. Article 33 of that Act sets a maximum administrative fine for businesses of 4% of the previous year's turnover or the Icelandic krona equivalent of 2 million EUR, whichever is higher.
+
+Separate data protection fines can reach 2.4 billion ISK or, for an undertaking, 4% of the previous year's worldwide turnover if higher.
 
 ## Additional reading
+
 - [Electronic Communications Act No. 70/2022 (Fjarskiptastofa)](https://fjarskiptastofa.is/english/legislation-and-secondary-law/)
-- [DLA Piper: Electronic marketing in Iceland](https://www.dlapiperdataprotection.com/index.html?t=electronic-marketing&c=IS)
+- [Electronic Communications Act, articles 94 and 102 (Icelandic)](https://www.althingi.is/lagas/nuna/2022070.html#G94)
+- [Data Protection Act, article 46 (Icelandic)](https://www.althingi.is/lagas/nuna/2018090.html#G46)
+- [Marketing Act 44/2026, article 33 (Icelandic)](https://www.althingi.is/lagas/nuna/2026044.html#G33)

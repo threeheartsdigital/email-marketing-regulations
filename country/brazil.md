@@ -1,26 +1,29 @@
 # Brazil
-Brazil's Lei Geral de Proteção de Dados Pessoais (LGPD) took effect in September 2020, with penalties becoming enforceable from August 2021. The LGPD is made up of 65 articles. Articles 17-22 deal with the rights of data subjects, those whose data is collected and/or processed, so mainly individuals or natural persons. It has 10 legal bases for the processing of personal data, four more than the GDPR. The national data protection authority (ANPD) is now actively enforcing the law, having issued its first fines in 2023.
+
+Brazil's Lei Geral de Proteção de Dados Pessoais (LGPD) governs how organisations use personal data, including personal email addresses. The national data protection authority (ANPD) enforces the law.
 
 ## Content required
-No Brazilian statute prescribes the content of marketing emails, but the LGPD's transparency principles mean emails should identify the sender, and a clear unsubscribe/opt-out option is expected. There's no defined time period for processing an unsubscribe.
+
+Under article 36 of the Consumer Defence Code, consumers must be able to recognise advertising immediately. Clearly identify the sender and give recipients an easy way to unsubscribe. The LGPD doesn't prescribe a particular unsubscribe format.
 
 ## Consent
-The sending of unsolicited communications must be done based on one of the two legal grounds for processing: consent, and controller's legitimate interest.
 
-In February 2024, the ANPD published its Guide on Legitimate Interest, confirming that legitimate interest can be a legal basis for direct marketing – subject to a documented balancing test. You must tell data subjects at collection that their data will be used for direct marketing, explain it in your privacy policy, and honour the right to object. Consent remains the safer basis, and purchased lists are hard to justify under either basis, since the people on them were never told at collection that you'd be marketing to them.
+Consent and legitimate interest are two common legal grounds for using personal data for marketing. If you rely on consent, make it easy to withdraw.
+
+Before relying on legitimate interest, document why you need the data, what recipients would reasonably expect and how you'll protect their rights. Explain your marketing use when collecting addresses. Purchased lists are hard to justify if people wouldn't expect to hear from you. Legitimate interest isn't available for sensitive personal data.
 
 ## Notable exceptions or requirements
-Brazil once had an industry self-regulation code for email marketing (CAPEM), created in 2010 by advertising and internet industry bodies. It was never legally binding and now appears dormant – its websites no longer resolve.
 
-There is no statutory soft opt-in. In practice, marketing to existing customers is handled through the legitimate interest basis, with the ANPD's balancing test applied and documented.
+Under article 18, people can object if processing without consent breaches the LGPD. In practice, honour all requests to stop marketing.
+
+There is no statutory soft opt-in. If you're relying on legitimate interest to email existing customers, carry out the same balancing test.
 
 ## Penalties
-According to LGPD, non-compliance will result in the following sanctions:
-- Warning, with an indication of the period for adopting corrective measures.
-- Simple fine of up to 2% of the revenue in Brazil of a private legal entity, group or conglomerate. The revenue is based on that for the prior financial year (excluding taxes) up to a total maximum of 50 million BRL per infraction.
-- Daily fine, subject to the total maximum referred above.
+
+The ANPD can impose sanctions including warnings, one-off fines and daily fines. A one-off fine may reach 2% of the private entity's, group's or conglomerate's Brazilian revenue for the previous financial year, excluding taxes, capped at 50 million BRL per infringement. The same total cap applies to daily fines.
 
 ## Additional reading
-- [Brazil's General Data Protection Law](https://usercentrics.com/knowledge-hub/brazil-lgpd-general-data-protection-law-overview/)
-- [ANPD: Guide on Legitimate Interest (Portuguese)](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_legitimo_interesse.pdf)
-- [DLA Piper: Electronic marketing in Brazil](https://www.dlapiperdataprotection.com/index.html?t=electronic-marketing&c=BR)
+
+- [ANPD – guidance on legitimate interest (Portuguese)](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-guia-orientativo-sobre-legitimo-interesse)
+- [LGPD, articles 7–10, 18 and 52](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm)
+- [Consumer Defence Code, article 36](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)

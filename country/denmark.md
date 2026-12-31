@@ -1,24 +1,27 @@
 # Denmark
-Denmark has two laws that govern email marketing and other forms of electronic marketing. These are the Danish Marketing Practices Act (Section 10 of which contains the spam prohibition) and EU GDPR. Both laws combined cover all aspects of electronic marketing in Denmark. The spam prohibition is enforced by the Consumer Ombudsman.
+
+Section 10 of the Danish Marketing Practices Act prohibits unsolicited electronic marketing. The Consumer Ombudsman enforces the spam rules. The GDPR governs the use of personal data.
 
 ## Content required
-Marketing emails must be clearly recognisable as marketing, and the identity of the sender on whose behalf the message is sent must not be disguised or concealed. Every message must provide a valid address to which the recipient can send a request that the communications stop. The spam provision does not specifically require a postal address in every email.
+
+Make the marketing and the sender's identity clear. Include a valid address where recipients can ask you to stop. Section 10 doesn't specifically require a postal address in every email.
 
 ## Consent
-You can only send marketing emails to those who have provided prior, voluntary, informed and specific consent to receive marketing emails from you. This applies to consumers and businesses alike.
 
-This can be either by having a double opt-in or by checking an explicit checkbox while subscribing with your privacy policy link mentioned there.
+Unless the customer exception applies, you need prior, voluntary, informed and specific consent. This applies to consumers and businesses alike.
 
 ## Notable exceptions or requirements
-There is an existing-customer exception (soft opt-in): if you obtained the email address during a sale, you may market your own similar products, provided an opt-out was offered when the details were collected and in every message since.
 
-As Denmark follows GDPR, some organisations (public authorities, or those doing large-scale monitoring or large-scale processing of sensitive data) must appoint a data protection officer.
+If you obtained a customer's email address during a sale and they haven't opted out, you may promote your own similar products or services. Offer a free, easy opt-out when you collect the address and in every message. Asking for a quote or entering a competition alone doesn't count as a sale.
 
 ## Penalties
-Spam fines follow a tiered model in force since 2022: 20,000 DKK for up to 30 messages (also the minimum fine – a single spam email has attracted a 20,000 DKK fine), 30,000 DKK for 31–50 messages, 50,000 DKK for 51–100 messages, and 50,000 DKK plus 200 DKK per message beyond 100. Repeat offences add 20%.
 
-The maximum fine available under the GDPR is up to 20 million EUR, or 4% annual global turnover – whichever is higher. The Danish Data Protection Agency is the governing body for data protection breaches.
+The Consumer Ombudsman's starting rates per offence depend on the number of unsolicited messages. The rates are 20,000 DKK for 1–30 messages, 30,000 DKK for 31–50 and 50,000 DKK for 51–100. Above 100, add 200 DKK for each extra message. The guidance sets a 20% increase for each subsequent offence.
+
+For serious GDPR breaches, fines can reach 20 million EUR or, for an undertaking, 4% of the previous year's worldwide turnover if higher.
 
 ## Additional reading
+
 - [GDPR official legal text on EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [Consumer Ombudsman: rules on unsolicited electronic communications](https://forbrugerombudsmanden.dk/alle-emner/uanmodede-henvendelser/uanmodede-elektroniske-henvendelser-spam)
+- [Consumer Ombudsman – December 2026 guidance and fine rates](https://forbrugerombudsmanden.dk/media/1czlccaz/spamvejledningen-2026.pdf#page=49)

@@ -1,21 +1,34 @@
 # South Africa
-South Africa has multiple regulations that relate to email marketing and spam. The Electronic Communications and Transactions Act (ECTA) 2002 was the first law to address unsolicited communication and opt-out requirements. Further regulations are stipulated in the Consumer Protection Act (CPA) 2008, and the Protection of Personal Information Act (POPIA) 2013. The Information Regulator published a Guidance Note on Direct Marketing in December 2024, confirming that consent is the default for email marketing.
 
-## Required content
-Section 45 of the Electronic Communications and Transactions Act requires all email campaigns to provide an opt-out or unsubscribe option to email recipients. There also needs to be a provision for recipients to request the source of how the sender obtained their personal contact details. POPIA separately requires the sender's identity and a contact address to be included in every marketing communication.
+The Protection of Personal Information Act 2013 (POPIA) sets out when you can send marketing emails. The Consumer Protection Act 2008 (CPA) also allows consumers to block direct marketing through the National Consumer Commission's National Opt-Out Registry.
+
+## Content required
+
+Under section 69 of POPIA, every marketing email must identify the sender or the person on whose behalf it was sent and give an address or other contact details the recipient can use to stop further messages.
 
 ## Consent
-Section 69 of POPIA prohibits sending marketing emails without first obtaining consent from the subscriber, with a soft opt-in exception for existing customers:
 
-- You may email an existing customer where their details were obtained in the context of a sale, you are marketing your own similar products or services, and you gave them the chance to object both at collection and in every message.
-- Otherwise, you may approach a person only once to ask for their consent, and that first message may only be a consent request, not a marketing pitch.
+You generally need prior written consent to send marketing emails. You can use Form 4, a substantially similar form or another free, reasonably accessible method such as email. Failing to opt out doesn't count as consent.
+
+You may email existing customers without fresh consent if you collected their details during a sale, you are marketing your own similar products or services and they haven't objected. Give them a free, easy way to opt out both when you collect their details and in every message.
+
+If someone hasn't already refused consent, you may approach them once to ask for it. Don't include a sales pitch in the request.
 
 ## Notable exceptions or requirements
-From 2026, the CPA Amendment Regulations create a national Opt-Out Registry administered by the National Consumer Commission. All direct marketers must register with the NCC and screen their databases against the registry at least monthly – marketing to consumers who have registered a block is prohibited. Consumer and marketer registration was scheduled to open in July 2026, with the registry expected to be fully operational later in the year.
+
+Direct marketers covered by the CPA must register with the National Consumer Commission. The Commission extended the registration deadline to **31 January 2027**. It says unregistered marketers may not contact consumers for direct marketing.
+
+Check your lists against the registry at least monthly and exclude anyone who has blocked your marketing. The registration extension didn't change the screening timetable. Screening is free until 15 April 2027.
 
 ## Penalties
-POPIA carries administrative fines of up to 10 million ZAR, and serious offences can attract up to 10 years' imprisonment. The Information Regulator has begun enforcing against email marketers – it issued its first direct marketing enforcement notice in February 2024, followed by a 100,000 ZAR infringement notice when the company failed to comply. Violations of the ECT Act incur a fine (no amount is specified in the Act) or imprisonment for up to 12 months, and CPA contraventions can be fined up to the greater of 1 million ZAR or 10% of annual turnover.
+
+CPA penalties can reach 1 million ZAR or 10% of annual turnover, whichever is higher. POPIA allows administrative fines of up to 10 million ZAR for certain offences. For example, the Information Regulator issued FT Rams Consulting a 100,000 ZAR infringement notice after the company failed to comply with an enforcement notice about marketing emails.
 
 ## Additional reading
+
 - [Information Regulator: Guidance Notes](https://inforegulator.org.za/guidance-notes/)
-- [Bowmans: South Africa's new opt-out registry for direct marketing](https://bowmanslaw.com/insights/south-africa-new-national-consumer-commission-opt-out-to-direct-marketing-registry/)
+- [POPIA, section 69](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf#page=39)
+- [Information Regulator – amended regulation 6 on consent](https://inforegulator.org.za/wp-content/uploads/2025/04/POPIA-2021-Regulations-FINAL-21-Jan-2025.pdf#page=7)
+- [POPIA, section 109 – administrative fines](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf#page=52)
+- [National Consumer Commission – registration and monthly checks](https://thencc.org.za/ncc-extends-closing-date-for-direct-marketer-registration/)
+- [Information Regulator – FT Rams Consulting](https://inforegulator.org.za/wp-content/uploads/2025/11/MEDIA-STATEMENT_INFORMATION-REGULATORS-LATEST-UPDATE-Journalist-ver.pdf#page=5)
